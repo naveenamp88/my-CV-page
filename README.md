@@ -33,9 +33,9 @@ He is a **certified translator** for online courses organized by NPTEL (National
    - **Associate Professor, NIRF Coordinator**, Dr.N.G.P. Institute of Technology, Coimbatore, India (Dec 2024 – Till date)
 - **Assistant Professor, Coordinator – Sponsored Research**, KPR Institute of Engineering and Technology, Coimbatore, India (May 2023 – Nov 2024)
 - **Assistant Professor, NIRF Coordinator**, Sri Eshwar College of Engineering, Coimbatore (May 2021 – May 2023)
-- **Assistant Director – Accreditation and Ranking, Assistant Professor**, Kalasalingam Academy of Research and Education (May 2016 – May 2021)
-- **Assistant Professor, Placement Coordinator**, Sri Krishna College of Technology, Coimbatore (January 2013 – May 2016)
-- **Assistant Professor**, Kalasalingam Academy of Research and Education (July 2011 – December 2012)
+- **Assistant Director – Accreditation and Ranking, Assistant Professor**, Kalasalingam Academy of Research and Education (May 2016 – May 2021) (July 2011 – November 2012)
+- **Assistant Professor, Placement Coordinator**, Sri Krishna College of Technology, Coimbatore (February 2013 – May 2016)
+
 
 ## Research Interests
 
